@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Local runtime data
+data/settlement_demo.db
+data/uploads/
+data/sample_exports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment secrets
+.env
+
+# Interview-private notes and prompts
+prompt.txt
+docs/interview_pitch.md
+docs/interview_demo_5min.md
+docs/interview_qa_10.md
+
+# IDE/local workspace artifacts
+.cursor/
+.vscode/
+.idea/
+assets/
+terminals/
+agent-transcripts/
+mcps/
